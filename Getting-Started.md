@@ -51,7 +51,7 @@ host-run vlc "Work:Videos/My Holiday.mp4"
 Download an archive onto the Amiga RAM disk on any supported host:
 
 ```text
-host-download https://aminet.net/dev/misc/example.lha RAM:
+host-download https://github.com/BlitterStudio/host-tools/releases/download/v2.6/Host-Tools-2.6.lha RAM:
 ```
 
 To open a class of files on the host from Workbench, set its **DefIcons** default tool to `host-multiview` (Linux/macOS). `host-path Work:Videos` prints the host path for a mounted directory when you need to check where it resolves.

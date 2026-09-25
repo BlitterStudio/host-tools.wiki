@@ -116,7 +116,7 @@ Downloads an HTTP, HTTPS, FTP, or FTPS URL through the host's `curl` or `wget` (
 Without a destination, the URL filename is used in the current directory. An existing directory destination also keeps the URL filename. An existing file is not overwritten unless `FORCE` is specified. The tool writes to a temporary file beside the destination and moves it into place after a successful transfer; failed or cancelled transfers do not replace the old file. Ctrl-C aborts a download. A current Amiberry can stream data with live progress; older Linux/macOS builds first download to the host and then transfer to the Amiga.
 
 ```text
-host-download https://aminet.net/dev/misc/example.lha RAM:
+host-download https://github.com/BlitterStudio/host-tools/releases/download/v2.6/Host-Tools-2.6.lha RAM:
 ```
 
 ## host-env
